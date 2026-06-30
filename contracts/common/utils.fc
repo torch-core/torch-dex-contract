@@ -502,6 +502,7 @@ cell pack_payout(int query_id, int proof, slice provider, slice recipient, cell 
     ;; Send each asset back to recipient
     int asset_len = assets_tuple.tlen();
     int non_zero_count = cal_nonzeros(targets_tuple);
+    throw_unless(error::tuple_length_mismatch, targets_tuple.tlen() == asset_len);
 
     repeat asset_len {
         cell send_asset = assets_tuple~tpop();
