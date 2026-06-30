@@ -23,6 +23,7 @@ const error::invalid_deposit_one_amount = 1019;
 const error::not_enough_ton = 1020;
 const error::same_assets = 1021;
 const error::invalid_deposit_sender = 1022;
+const error::tuple_length_mismatch = 1023;
 
 ;; Pool
 const error::no_suitable_D = 2000;
